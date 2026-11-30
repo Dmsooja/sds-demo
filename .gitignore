@@ -25,3 +25,12 @@ dist-ssr
 *.sln
 *.sw?
 *storybook.log
+
+# Native
+native/swift/.build/
+native/swift/.swiftpm/
+native/flutter/.dart_tool/
+native/flutter/build/
+native/flutter/.flutter-plugins-dependencies
+native/kotlin/.gradle/
+native/kotlin/build/

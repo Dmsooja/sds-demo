@@ -1,0 +1,12 @@
+name: filmin_demo
+description: Native Filmin card and CTA demo counterparts for Code Connect.
+publish_to: none
+version: 0.1.0
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+flutter:
+  assets:
+    - assets/filmin_artwork.png

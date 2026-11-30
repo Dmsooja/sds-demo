@@ -1,6 +1,7 @@
 {
   "codeConnect": {
     "include": ["**/*.figma.ts", "**/*.figma.batch.json"],
+    "exclude": ["native/**"],
     "language": "jsx",
     "label": "React",
     "documentUrlSubstitutions": {
